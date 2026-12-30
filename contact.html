@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us | Prime &amp; Shine Coatings — Adelaide Painting Specialists</title>
+  <meta name="description"
+    content="Contact Prime &amp; Shine Coatings in Adelaide, South Australia. Request a free residential or commercial painting quote or speak with our team today.">
+
+  <!-- Google Fonts: Poppins -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+    rel="stylesheet">
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="assets/css/bootstrap/bootstrap.min.css">
+  <link rel="stylesheet" href="assets/css/custom/style.css">
+</head>
+
+<body class="contact-page">
+
+  <!-- =========================
+       HEADER: Top Info Bar + Main Navigation (Reused from index.html)
+       ========================= -->
+  <header class="site-header" id="siteHeader">
+    <div class="top-bar">
+      <div class="ps-container top-bar-inner">
+        <div class="top-bar-contact">
+          <a href="mailto:info@primeandshinecoatings.com.au" class="top-bar-link">
+            <span class="top-icon-circle" aria-hidden="true"><i class="bi bi-envelope-fill"></i></span>
+            <span>info@primeandshinecoatings.com.au</span>
+          </a>
+          <a href="tel:0470643942" class="top-bar-link">
+            <span class="top-icon-circle" aria-hidden="true"><i class="bi bi-telephone-fill"></i></span>
+            <span>0470643942</span>
+          </a>
+        </div>
+        <div class="top-bar-social" aria-label="Social media links">
+          <a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M14.5 8.5V6.6c0-.8.5-1 1-1h2.2V2.2L14.7 2c-3.4 0-4.2 2.5-4.2 4.1v2.4H8v3.6h2.5V22h4v-9.9h2.8l.4-3.6h-3.2z" />
+            </svg>
+          </a>
+          <a href="https://x.com/" target="_blank" rel="noopener noreferrer" aria-label="X">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round" aria-hidden="true">
+              <path d="M4.5 3.5h4.2l4.4 6.2 5.3-6.2h2.2l-6.4 7.5 6.9 9.5h-4.2l-4.7-6.6-5.7 6.6H4.3l6.8-7.9-6.6-9.1z" />
+              <path d="M7.6 5.2l8.9 13.1" stroke-width="1.35" />
+            </svg>
+          </a>
+          <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="3" y="3" width="18" height="18" rx="5" ry="5" />
+              <circle cx="12" cy="12" r="4" />
+              <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none" />
+            </svg>
+          </a>
+          <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M6.94 8.5H3.56V20h3.38V8.5zM5.25 3.5a2 2 0 1 0 0 4 2 2 0 0 0 0-4zM20.44 13.02c0-3.42-1.82-5.02-4.26-5.02-1.96 0-2.84 1.08-3.33 1.84V8.5H9.48c.05 1 0 11.5 0 11.5h3.37v-6.42c0-.34.02-.69.13-.93.27-.69.9-1.4 1.95-1.4 1.38 0 1.93 1.05 1.93 2.59V20h3.58v-6.98z" />
+            </svg>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <nav class="navbar navbar-expand-xl main-navbar" aria-label="Primary navigation">
+      <div class="ps-container navbar-inner">
+        <a class="navbar-brand site-logo" href="index.html">
+          <img src="assets/images/prime-shine-logo.png" alt="Prime &amp; Shine Coatings Logo">
+        </a>
+
+        <button class="navbar-toggler custom-toggler" type="button" data-bs-toggle="collapse"
+          data-bs-target="#mainNavCollapse" aria-controls="mainNavCollapse" aria-expanded="false"
+          aria-label="Toggle navigation">
+          <span class="toggler-line"></span>
+          <span class="toggler-line"></span>
+          <span class="toggler-line"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="mainNavCollapse">
+          <ul class="navbar-nav main-nav-list mx-auto">
+            <li class="nav-item">
+              <a class="nav-link" href="index.html">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="about.html">About Us</a>
+            </li>
+            <li class="nav-item dropdown">
+              <a class="nav-link dropdown-toggle" href="services.html" id="servicesDropdown" role="button"
+                data-bs-toggle="dropdown" aria-expanded="false">
+                Services
+                <i class="bi bi-chevron-down nav-chevron" aria-hidden="true"></i>
+              </a>
+              <ul class="dropdown-menu ps-dropdown" aria-labelledby="servicesDropdown">
+                <li><a class="dropdown-item" href="service-detail.html?service=residential-painting">Residential Painting</a></li>
+                <li><a class="dropdown-item" href="service-detail.html?service=commercial-painting">Commercial Painting</a></li>
+                <li><a class="dropdown-item" href="service-detail.html?service=renovation-painting">Renovation Painting</a></li>
+                <li><a class="dropdown-item" href="service-detail.html?service=new-homes-painting">New Homes Painting</a></li>
+                <li><a class="dropdown-item" href="service-detail.html?service=specialist-spraying">Specialist Spray</a></li>
+              </ul>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="gallery.html">Gallery</a>
+            </li>
+            <li class="nav-item dropdown">
+              <a class="nav-link dropdown-toggle" href="service-areas.html" id="areasDropdown" role="button"
+                data-bs-toggle="dropdown" aria-expanded="false">
+                Service Areas
+                <i class="bi bi-chevron-down nav-chevron" aria-hidden="true"></i>
+              </a>
+              <ul class="dropdown-menu ps-dropdown" aria-labelledby="areasDropdown">
+                <li><a class="dropdown-item" href="service-areas.html#adelaide-cbd">Adelaide CBD</a></li>
+                <li><a class="dropdown-item" href="service-areas.html#glenelg">Glenelg</a></li>
+                <li><a class="dropdown-item" href="service-areas.html#norwood">Norwood</a></li>
+                <li><a class="dropdown-item" href="service-areas.html#marion">Marion</a></li>
+                <li><a class="dropdown-item" href="service-areas.html#port-adelaide">Port Adelaide</a></li>
+                <li><a class="dropdown-item" href="service-areas.html#elizabeth">Elizabeth</a></li>
+                <li><a class="dropdown-item" href="service-areas.html#mount-barker">Mount Barker</a></li>
+                <li><a class="dropdown-item" href="service-areas.html#tea-tree-plaza">Tea Tree Plaza</a></li>
+              </ul>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link active" href="contact.html" aria-current="page">Contact</a>
+            </li>
+          </ul>
+
+          <div class="nav-actions">
+            <a href="tel:0470643942" class="nav-phone-link">
+              <span class="nav-phone-icon" aria-hidden="true"><i class="bi bi-telephone-fill"></i></span>
+              <span>0470643942</span>
+            </a>
+            <a href="#contact-form-section" class="btn-teal nav-cta-btn">Get a Free Quote</a>
+          </div>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- =========================
+         CONTACT HERO BANNER (Matches About Us Hero Design)
+         ========================= -->
+    <section class="about-hero ps-inner-hero" aria-label="Contact Us banner">
+      <div class="about-hero-image">
+        <img src="assets/images/hero-house-painting.webp" alt="Professionally painted Adelaide home exterior by Prime &amp; Shine Coatings">
+      </div>
+      <div class="about-hero-overlay" aria-hidden="true"></div>
+
+      <div class="ps-container about-hero-container">
+        <div class="about-hero-content">
+          <p class="about-hero-eyebrow ps-hero-anim">GET IN TOUCH</p>
+          <h1 class="about-hero-title ps-hero-anim">Contact Us</h1>
+          <p class="about-hero-desc ps-hero-anim">
+            Let&rsquo;s bring your painting vision to life. Get in touch with Prime &amp; Shine Coatings today.
+          </p>
+          <nav class="about-hero-breadcrumb ps-hero-anim" aria-label="Breadcrumb">
+            <a href="index.html">Home</a>
+            <span class="about-hero-sep" aria-hidden="true">/</span>
+            <span aria-current="page">Contact Us</span>
+          </nav>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================
+         MAIN CONTACT SECTION (Two-Column Form + Sage-Green Info Panel)
+         ========================= -->
+    <section class="ps-contact-section" id="contact-form-section" aria-labelledby="contactFormHeading">
+      <div class="ps-contact-container">
+        <div class="ps-contact-grid">
+          <!-- Left Column (~63%): 24x7 Support Icon + Exact Reused Quote Form -->
+          <div class="ps-contact-form-panel ps-srv-reveal">
+            <div class="ps-contact-form-head">
+              <span class="ps-contact-support-icon" aria-hidden="true">
+                <svg width="82" height="82" viewBox="0 0 88 88" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M44 10C25.22 10 10 25.22 10 44C10 62.78 25.22 78 44 78C49.6 78 54.9 76.65 59.56 74.26" stroke="#788571" stroke-width="2.6" stroke-linecap="round"/>
+                  <path d="M44 10C58.8 10 71.4 19.45 76.08 32.65" stroke="#788571" stroke-width="2.6" stroke-linecap="round"/>
+                  <path d="M44 10V16.5M10 44H16.5M44 78V71.5M20 20L24.5 24.5M68 20L63.5 24.5M20 68L24.5 63.5" stroke="#788571" stroke-width="2.4" stroke-linecap="round"/>
+                  <text x="41" y="51" text-anchor="middle" font-family="Poppins, sans-serif" font-size="29" font-weight="500" fill="#788571">24</text>
+                  <path d="M68.2 35.8C64.9 35.8 63.2 39 63.2 43.2C63.2 47.4 61.5 52.8 57.5 56.8C53.5 60.8 48.2 62.5 44.2 62.5C40.1 62.5 37 64.2 37 67.5C37 70.8 40.3 73.2 44.8 73.2C52.6 73.2 60.8 69.2 66.2 63.8C71.6 58.4 75.5 50.2 75.5 42.4C75.5 38 72.1 35.8 68.2 35.8Z" stroke="#788571" stroke-width="2.6" stroke-linejoin="round" fill="#F3F4F1"/>
+                  <path d="M72 34L79 29L74.8 39" stroke="#788571" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </span>
+              <h2 class="ps-contact-heading" id="contactFormHeading">We&rsquo;re Here To Provide<br>24X7 Support</h2>
+            </div>
+
+            <form id="footerQuoteForm" class="quote-form ps-contact-form" novalidate>
+              <div class="quote-form-grid">
+                <div class="quote-field">
+                  <label for="quoteName" class="visually-hidden">Full Name</label>
+                  <input type="text" id="quoteName" name="fullName" class="quote-input" placeholder="Full Name" required>
+                  <div class="field-error" aria-live="polite"></div>
+                </div>
+                <div class="quote-field">
+                  <label for="quotePhone" class="visually-hidden">Phone</label>
+                  <input type="tel" id="quotePhone" name="phone" class="quote-input" placeholder="Phone" required>
+                  <div class="field-error" aria-live="polite"></div>
+                </div>
+                <div class="quote-field">
+                  <label for="quoteEmail" class="visually-hidden">Email</label>
+                  <input type="email" id="quoteEmail" name="email" class="quote-input" placeholder="Email" required>
+                  <div class="field-error" aria-live="polite"></div>
+                </div>
+                <div class="quote-field">
+                  <label for="quoteLocation" class="visually-hidden">Location</label>
+                  <input type="text" id="quoteLocation" name="location" class="quote-input" placeholder="Location" required>
+                  <div class="field-error" aria-live="polite"></div>
+                </div>
+              </div>
+              <div class="quote-field quote-field-full">
+                <label for="quoteMessage" class="visually-hidden">Message</label>
+                <textarea id="quoteMessage" name="message" class="quote-input quote-textarea" placeholder="Message" rows="5"></textarea>
+              </div>
+              <div class="text-center">
+                <button type="submit" class="quote-submit-btn">APPOINTMENT NOW</button>
+              </div>
+              <div class="form-status text-center" id="quoteFormStatus" role="status" aria-live="polite"></div>
+            </form>
+          </div>
+
+          <!-- Right Column (~37%): Sage-Green Information Panel -->
+          <aside class="ps-contact-info-panel ps-srv-reveal" aria-labelledby="sayHelloHeading">
+            <h2 class="ps-contact-info-heading" id="sayHelloHeading">Say Hello!</h2>
+            <p class="ps-contact-info-desc">
+              Have a painting project in mind? We&rsquo;re here to help. Get in touch with our team to discuss your requirements and receive a personalised quote.
+            </p>
+
+            <div class="ps-contact-info-media">
+              <img src="assets/images/about-kitchen-interior.webp" alt="Freshly painted sage-green kitchen interior by Prime &amp; Shine Coatings">
+            </div>
+
+            <div class="ps-contact-hours">
+              <h3 class="ps-contact-hours-title">Opening Hours:</h3>
+              <ul class="ps-contact-hours-list">
+                <li>Mon &ndash; Fri: 9:00 AM &ndash; 5:00 PM</li>
+                <li>Sat: By Appointment</li>
+                <li>Sun: Closed</li>
+              </ul>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================
+         FULL-WIDTH GOOGLE MAP SECTION (Adelaide, South Australia)
+         ========================= -->
+    <section class="ps-contact-map-section" aria-label="Prime &amp; Shine Coatings service location map">
+      <div class="ps-contact-map-wrap">
+        <iframe
+          title="Prime and Shine Coatings — Adelaide, South Australia"
+          src="https://maps.google.com/maps?q=Adelaide%2C%20South%20Australia&amp;t=&amp;z=12&amp;ie=UTF8&amp;iwloc=&amp;output=embed"
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+          allowfullscreen></iframe>
+      </div>
+    </section>
+  </main>
+
+  <!-- =========================
+       FOOTER (Reused from index.html)
+       ========================= -->
+  <footer class="site-footer" id="contact">
+    <div class="footer-main">
+      <div class="ps-container">
+        <div class="footer-grid">
+          <div class="footer-brand-col">
+            <a href="index.html" class="footer-logo-link">
+              <img src="assets/images/prime-shine-logo.png" alt="Prime &amp; Shine Coatings Logo" class="footer-logo">
+            </a>
+            <div class="footer-social" aria-label="Social media links">
+              <a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M14.5 8.5V6.6c0-.8.5-1 1-1h2.2V2.2L14.7 2c-3.4 0-4.2 2.5-4.2 4.1v2.4H8v3.6h2.5V22h4v-9.9h2.8l.4-3.6h-3.2z" />
+                </svg>
+              </a>
+              <a href="https://x.com/" target="_blank" rel="noopener noreferrer" aria-label="X">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M4.5 3.5h4.2l4.4 6.2 5.3-6.2h2.2l-6.4 7.5 6.9 9.5h-4.2l-4.7-6.6-5.7 6.6H4.3l6.8-7.9-6.6-9.1z" />
+                  <path d="M7.6 5.2l8.9 13.1" stroke-width="1.35" />
+                </svg>
+              </a>
+              <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="3" y="3" width="18" height="18" rx="5" ry="5" />
+                  <circle cx="12" cy="12" r="4" />
+                  <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none" />
+                </svg>
+              </a>
+              <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M6.94 8.5H3.56V20h3.38V8.5zM5.25 3.5a2 2 0 1 0 0 4 2 2 0 0 0 0-4zM20.44 13.02c0-3.42-1.82-5.02-4.26-5.02-1.96 0-2.84 1.08-3.33 1.84V8.5H9.48c.05 1 0 11.5 0 11.5h3.37v-6.42c0-.34.02-.69.13-.93.27-.69.9-1.4 1.95-1.4 1.38 0 1.93 1.05 1.93 2.59V20h3.58v-6.98z" />
+                </svg>
+              </a>
+            </div>
+          </div>
+
+          <div class="footer-col">
+            <h3 class="footer-heading">QUICK LINKS</h3>
+            <ul class="footer-links">
+              <li><a href="index.html">Home</a></li>
+              <li><a href="about.html">About Us</a></li>
+              <li><a href="services.html">Services</a></li>
+              <li><a href="gallery.html">Gallery</a></li>
+              <li><a href="service-areas.html">Service Areas</a></li>
+              <li><a href="contact.html">Contact</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <h3 class="footer-heading">OUR SERVICES</h3>
+            <ul class="footer-links">
+              <li><a href="service-detail.html?service=residential-painting">Residential Painting</a></li>
+              <li><a href="service-detail.html?service=commercial-painting">Commercial Painting</a></li>
+              <li><a href="service-detail.html?service=renovation-painting">Renovation Painting</a></li>
+              <li><a href="service-detail.html?service=new-homes-painting">New Homes Painting</a></li>
+              <li><a href="service-detail.html?service=specialist-spraying">Specialist Spray</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-col footer-contact-col">
+            <h3 class="footer-heading">CONTACT US</h3>
+            <ul class="footer-contact-list">
+              <li>
+                <span class="footer-contact-icon" aria-hidden="true"><i class="bi bi-geo-alt-fill"></i></span>
+                <span>Adelaide, South Australia</span>
+              </li>
+              <li>
+                <span class="footer-contact-icon" aria-hidden="true"><i class="bi bi-telephone-fill"></i></span>
+                <a href="tel:0470643942" class="footer-phone">0470643942</a>
+              </li>
+              <li>
+                <span class="footer-contact-icon" aria-hidden="true"><i class="bi bi-envelope-fill"></i></span>
+                <a href="mailto:info@primeandshinecoatings.com.au" class="footer-email">info@primeandshinecoatings.com.au</a>
+              </li>
+            </ul>
+            <p class="footer-abn">ABN: 23 684 449 545</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="ps-container">
+        <p class="copyright-text">Copyright &copy; 2026 Prime and Shine Coatings. All Rights Reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="assets/js/main.js"></script>
+</body>
+
+</html>
