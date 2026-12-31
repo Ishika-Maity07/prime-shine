@@ -11657,15 +11657,56 @@ a {
   min-height: 51px;
   display: flex;
   align-items: center;
-  justify-content: center;
   padding: 12px 0;
 }
 
+.footer-bottom .ps-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px 24px;
+}
+
 .copyright-text {
-  text-align: center;
+  text-align: left;
   font-size: 16px;
   color: #FFFFFF;
   margin: 0;
+}
+
+.footer-credit-text {
+  text-align: right;
+  font-size: 16px;
+  color: #FFFFFF;
+  margin: 0;
+}
+
+.footer-credit-link {
+  color: #FFFFFF;
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  transition: color 0.25s ease;
+}
+
+.footer-credit-link:hover {
+  color: var(--hero-gold);
+}
+
+@media (max-width: 767px) {
+  .footer-bottom .ps-container {
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+    gap: 6px;
+  }
+
+  .copyright-text,
+  .footer-credit-text {
+    text-align: center;
+    font-size: 13px;
+  }
 }
 
 /* ==========================================================================
